@@ -1,0 +1,3 @@
+{
+  "extends": ["workarounds:javaLTSVersions"]
+}
